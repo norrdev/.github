@@ -13,10 +13,9 @@
 </div>
 
 ## About
-NorrDev is a personal laboratory for exploring new technologies, building useful tools, and contributing to the open-source ecosystem.
+NorrDev is a personal laboratory for exploring new technologies and building useful tools.
 
 ## Projects
-We build things across different domains:
 - **Open Source:** Tools and libraries.
 - **Side Projects:** Niche applications and experimental tech.
 - **Internal Tools:** Automations and utilities.
