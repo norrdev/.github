@@ -17,8 +17,8 @@ NorrDev is a personal laboratory for exploring new technologies, building useful
 
 ## Projects
 We build things across different domains:
-- **Open Source:** Tools and libraries for the community.
-- **Side Projects:** Niche applications and experimental web tech.
+- **Open Source:** Tools and libraries.
+- **Side Projects:** Niche applications and experimental tech.
 - **Internal Tools:** Automations and utilities.
 
 ## Connect
